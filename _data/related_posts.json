@@ -13,7 +13,7 @@
     "document_pooling": "equal-weight-summary-and-content",
     "metric": "cosine-distance",
     "limit": 3,
-    "corpus_hash": "5f037d15542660455e9656a6a8c1f3a5b8cf6ad412464d097f61cf7b4fffada7"
+    "corpus_hash": "45a26bb11ed5d234b3af0101c77a539dc0e823e6ffd8059a95da4a2cfb77a4b4"
   },
   "pages": {
     "/articles/10-coisas-que-alguns-especialistas-e-jornalistas-erram-sobre-bitcoin-e-criptomoedas/": [
@@ -23,14 +23,14 @@
         "distance": 0.024205
       },
       {
+        "url": "/articles/dez-anos-de-bitcoin/",
+        "title": "Dez anos de Bitcoin",
+        "distance": 0.037069
+      },
+      {
         "url": "/articles/elon-musk-errado/",
         "title": "Elon Musk está errado e eu posso provar",
         "distance": 0.041134
-      },
-      {
-        "url": "/media/podcast-bettermoney-101-perguntas-sobre-bitcoin/",
-        "title": "Podcast - BetterMoney - 101 Perguntas sobre Bitcoin",
-        "distance": 0.042117
       }
     ],
     "/articles/17-fatos-todo-iniciante-precisa-aprender/": [
@@ -45,9 +45,9 @@
         "distance": 0.03129
       },
       {
-        "url": "/articles/revolucao-taro/",
-        "title": "A Revolução Taro",
-        "distance": 0.036702
+        "url": "/articles/dez-anos-de-bitcoin/",
+        "title": "Dez anos de Bitcoin",
+        "distance": 0.033147
       }
     ],
     "/articles/as-corretoras-brasileiras-de-criptomoedas-falsificam-volume-de-bitcoin/": [
@@ -82,6 +82,23 @@
         "url": "/media/podcast-liquid-network-code-satoshi/",
         "title": "Podcast - Liquid Network - LLMs for Bitcoin Development with Spirit of Satoshi",
         "distance": 0.080341
+      }
+    ],
+    "/articles/dez-anos-de-bitcoin/": [
+      {
+        "url": "/articles/17-fatos-todo-iniciante-precisa-aprender/",
+        "title": "17 fatos que todo iniciante no Bitcoin precisa aprender",
+        "distance": 0.033147
+      },
+      {
+        "url": "/articles/novas-tecnologias-bitcoin/",
+        "title": "Quais novas tecnologias devem surgir nos próximos anos no Bitcoin?",
+        "distance": 0.034801
+      },
+      {
+        "url": "/articles/os-7-fundamentos-do-maximalismo-do-bitcoin/",
+        "title": "Os 7 fundamentos do maximalismo do bitcoin",
+        "distance": 0.035326
       }
     ],
     "/articles/elon-musk-errado/": [
@@ -147,9 +164,9 @@
         "distance": 0.03403
       },
       {
-        "url": "/articles/17-fatos-todo-iniciante-precisa-aprender/",
-        "title": "17 fatos que todo iniciante no Bitcoin precisa aprender",
-        "distance": 0.038945
+        "url": "/articles/dez-anos-de-bitcoin/",
+        "title": "Dez anos de Bitcoin",
+        "distance": 0.034801
       }
     ],
     "/articles/os-7-fundamentos-do-maximalismo-do-bitcoin/": [
@@ -159,14 +176,14 @@
         "distance": 0.03129
       },
       {
+        "url": "/articles/dez-anos-de-bitcoin/",
+        "title": "Dez anos de Bitcoin",
+        "distance": 0.035326
+      },
+      {
         "url": "/articles/revolucao-taro/",
         "title": "A Revolução Taro",
         "distance": 0.035627
-      },
-      {
-        "url": "/media/podcast-bipa-cast-22-101-perguntas-sobre-bitcoin/",
-        "title": "Podcast - Bipa Cast 22 - 101 Perguntas sobre o Bitcoin",
-        "distance": 0.039088
       }
     ],
     "/articles/revolucao-taro/": [
@@ -181,9 +198,9 @@
         "distance": 0.035627
       },
       {
-        "url": "/articles/17-fatos-todo-iniciante-precisa-aprender/",
-        "title": "17 fatos que todo iniciante no Bitcoin precisa aprender",
-        "distance": 0.036702
+        "url": "/articles/dez-anos-de-bitcoin/",
+        "title": "Dez anos de Bitcoin",
+        "distance": 0.036054
       }
     ],
     "/articles/role-bitcoin-gen-ai/": [
@@ -334,9 +351,9 @@
         "distance": 0.040664
       },
       {
-        "url": "/articles/revolucao-taro/",
-        "title": "A Revolução Taro",
-        "distance": 0.042147
+        "url": "/articles/dez-anos-de-bitcoin/",
+        "title": "Dez anos de Bitcoin",
+        "distance": 0.042065
       }
     ],
     "/media/chile-menor-inflacao-la-tercera/": [
@@ -1252,9 +1269,9 @@
         "distance": 0.055779
       },
       {
-        "url": "/articles/revolucao-taro/",
-        "title": "A Revolução Taro",
-        "distance": 0.056826
+        "url": "/articles/dez-anos-de-bitcoin/",
+        "title": "Dez anos de Bitcoin",
+        "distance": 0.056208
       }
     ],
     "/projects/o-padrao-fiduciario/": [
