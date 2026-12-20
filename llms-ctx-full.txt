@@ -80,7 +80,7 @@ Content type: article
 Tags: ai, codex, writing, evals, bitcoin
 Summary: How I built breno-voice, tested four versions against my own writing with blind pairwise comparisons, and found out where the skill helped.
 
-I have a reasonably large collection of examples of how I would explain Bitcoin to someone who knows very little about it. A few years ago I went through the trouble of coming up with 101 questions this person might ask me, answering all of them and publishing a book.
+I have a reasonably large collection of examples of how I would explain Bitcoin to someone who knows very little about it. A few years ago I went through the trouble of coming up with 101 questions this person might ask me, answering all of them and publishing [a book](https://bitcoin101.site/).
 
 It occurred to me that I could use the book to answer a 102nd question. How much of the way I write could I teach an AI using examples from a book I had already written?
 
@@ -102,7 +102,7 @@ Fortunately, you can skip the part where you write a book.
 
 ## What exactly am I teaching the model?
 
-In question 21 of the book, I explain how to change the rules of Bitcoin. Anyone can download the source code and change the rules. Quite a few people have done it, actually.
+In [question 21 of the book](https://bitcoin101.site/cap%C3%ADtulo%20aberto/2025/01/23/indice/), I explain how to change the rules of Bitcoin. Anyone can download the source code and change the rules. Quite a few people have done it, actually.
 
 I then ask the reader to consider what happens if I make a copy of a contract between two other people and change one of the clauses. I now have a perfectly good copy of a contract that neither of them has agreed to. I still have to convince both of them to abandon the previous contract and adopt mine.
 
@@ -172,7 +172,7 @@ The fourth version was the first to beat the model without the skill. On the 10 
 
 What I’d like to try next is to go back to the notes I had in Obsidian *before* I wrote an article and give the model those notes. After all, by far the most inconvenient requirement of my current experiment is that in order to find out how well an AI would write my next article, I have to write it first.
 
-Of the 13 articles on my website, only two were in English. The skill lost both comparisons.
+Of the 13 articles on my website, only two were in English. One was about [the role of Bitcoin in the era of generative AI](https://brenorb.com/articles/role-bitcoin-gen-ai/) and the other about [training an AI on Miniscript in a week](https://brenorb.com/articles/bolt-fun-story/). The skill lost both comparisons.
 
 I used it to write this one.
 

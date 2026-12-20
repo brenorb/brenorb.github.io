@@ -13,7 +13,7 @@
     "document_pooling": "equal-weight-summary-and-content",
     "metric": "cosine-distance",
     "limit": 3,
-    "corpus_hash": "40212d5b771489ae4f4e47c6422dca9cb20e95c552ef0e4d3b4b65e5bc7f0103"
+    "corpus_hash": "19401b120f73f8c31c5383d8520138333415faa3741d0456327d36d06fb237ed"
   },
   "pages": {
     "/articles/10-coisas-que-alguns-especialistas-e-jornalistas-erram-sobre-bitcoin-e-criptomoedas/": [
@@ -139,17 +139,17 @@
       {
         "url": "/articles/role-bitcoin-gen-ai/",
         "title": "The Role of Bitcoin in the Era of Generative AI",
-        "distance": 0.075392
+        "distance": 0.074569
       },
       {
         "url": "/articles/bolt-fun-story/",
         "title": "Bolt Fun Story: training an AI on Miniscript in a week",
-        "distance": 0.081165
+        "distance": 0.080479
       },
       {
         "url": "/projects/fran/",
         "title": "Fran / AI++ - Voice-first Bitcoin AI assistant",
-        "distance": 0.096238
+        "distance": 0.095515
       }
     ],
     "/articles/nao-existem-atalhos-para-uma-criptomoeda-de-preco-estavel/": [
@@ -224,7 +224,7 @@
       {
         "url": "/articles/how-i-built-breno-voice/",
         "title": "How I built a Codex skill to write like me",
-        "distance": 0.075392
+        "distance": 0.074569
       },
       {
         "url": "/articles/bolt-fun-story/",
@@ -1062,7 +1062,7 @@
       {
         "url": "/articles/how-i-built-breno-voice/",
         "title": "How I built a Codex skill to write like me",
-        "distance": 0.11008
+        "distance": 0.10983
       },
       {
         "url": "/projects/portfolio-optimization-thesis/",
@@ -1351,7 +1351,7 @@
       {
         "url": "/articles/how-i-built-breno-voice/",
         "title": "How I built a Codex skill to write like me",
-        "distance": 0.096547
+        "distance": 0.096175
       },
       {
         "url": "/articles/role-bitcoin-gen-ai/",
@@ -1373,7 +1373,7 @@
       {
         "url": "/articles/how-i-built-breno-voice/",
         "title": "How I built a Codex skill to write like me",
-        "distance": 0.104232
+        "distance": 0.104
       }
     ],
     "/projects/satoshi-7b/": [
