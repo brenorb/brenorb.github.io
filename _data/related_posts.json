@@ -13,7 +13,7 @@
     "document_pooling": "equal-weight-summary-and-content",
     "metric": "cosine-distance",
     "limit": 3,
-    "corpus_hash": "45a26bb11ed5d234b3af0101c77a539dc0e823e6ffd8059a95da4a2cfb77a4b4"
+    "corpus_hash": "40212d5b771489ae4f4e47c6422dca9cb20e95c552ef0e4d3b4b65e5bc7f0103"
   },
   "pages": {
     "/articles/10-coisas-que-alguns-especialistas-e-jornalistas-erram-sobre-bitcoin-e-criptomoedas/": [
@@ -135,6 +135,23 @@
         "distance": 0.060851
       }
     ],
+    "/articles/how-i-built-breno-voice/": [
+      {
+        "url": "/articles/role-bitcoin-gen-ai/",
+        "title": "The Role of Bitcoin in the Era of Generative AI",
+        "distance": 0.075392
+      },
+      {
+        "url": "/articles/bolt-fun-story/",
+        "title": "Bolt Fun Story: training an AI on Miniscript in a week",
+        "distance": 0.081165
+      },
+      {
+        "url": "/projects/fran/",
+        "title": "Fran / AI++ - Voice-first Bitcoin AI assistant",
+        "distance": 0.096238
+      }
+    ],
     "/articles/nao-existem-atalhos-para-uma-criptomoeda-de-preco-estavel/": [
       {
         "url": "/articles/17-fatos-todo-iniciante-precisa-aprender/",
@@ -205,6 +222,11 @@
     ],
     "/articles/role-bitcoin-gen-ai/": [
       {
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built a Codex skill to write like me",
+        "distance": 0.075392
+      },
+      {
         "url": "/articles/bolt-fun-story/",
         "title": "Bolt Fun Story: training an AI on Miniscript in a week",
         "distance": 0.079643
@@ -213,11 +235,6 @@
         "url": "/media/podcast-tapa-da-mao-invisivel-431/",
         "title": "Podcast - Tapa da Mão Invisível #431 - IA, Bitcoin e o futuro do capitalismo",
         "distance": 0.080607
-      },
-      {
-        "url": "/projects/fran/",
-        "title": "Fran / AI++ - Voice-first Bitcoin AI assistant",
-        "distance": 0.080693
       }
     ],
     "/articles/warren-buffett-bitcoin/": [
@@ -1043,14 +1060,14 @@
         "distance": 0.107172
       },
       {
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built a Codex skill to write like me",
+        "distance": 0.11008
+      },
+      {
         "url": "/projects/portfolio-optimization-thesis/",
         "title": "Portfolio optimization using variance-adjusted mean and predictive structures",
         "distance": 0.110589
-      },
-      {
-        "url": "/projects/reinforcement-learning-financial-markets-thesis/",
-        "title": "Reinforcement learning applied to financial markets",
-        "distance": 0.115048
       }
     ],
     "/projects/docs2epub/": [
@@ -1332,14 +1349,14 @@
         "distance": 0.062497
       },
       {
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built a Codex skill to write like me",
+        "distance": 0.096547
+      },
+      {
         "url": "/articles/role-bitcoin-gen-ai/",
         "title": "The Role of Bitcoin in the Era of Generative AI",
         "distance": 0.097778
-      },
-      {
-        "url": "/media/quant-finance-investimento/",
-        "title": "Podcast - Papo Aberto 10 - Análise de Dados pode facilitar seu investimento em Digital Assets? Quant Finance",
-        "distance": 0.102953
       }
     ],
     "/projects/reinforcement-learning-financial-markets-thesis/": [
@@ -1354,9 +1371,9 @@
         "distance": 0.100725
       },
       {
-        "url": "/media/quant-finance-investimento/",
-        "title": "Podcast - Papo Aberto 10 - Análise de Dados pode facilitar seu investimento em Digital Assets? Quant Finance",
-        "distance": 0.105613
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built a Codex skill to write like me",
+        "distance": 0.104232
       }
     ],
     "/projects/satoshi-7b/": [
