@@ -13,6 +13,7 @@ tags:
 - evals
 - bitcoin
 comments: false
+feature: /assets/generated/breno-voice.jpg
 ---
 
 I have a reasonably large collection of examples of how I would explain Bitcoin to someone who knows very little about it. A few years ago I went through the trouble of coming up with 101 questions this person might ask me, answering all of them and publishing [a book](https://bitcoin101.site/).
