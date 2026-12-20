@@ -13,7 +13,7 @@
     "document_pooling": "equal-weight-summary-and-content",
     "metric": "cosine-distance",
     "limit": 3,
-    "corpus_hash": "19401b120f73f8c31c5383d8520138333415faa3741d0456327d36d06fb237ed"
+    "corpus_hash": "6fa78383cb9ff7f5ae1d2879d4c0ccd641f2cec2f557864a7c865709369f8501"
   },
   "pages": {
     "/articles/10-coisas-que-alguns-especialistas-e-jornalistas-erram-sobre-bitcoin-e-criptomoedas/": [
@@ -74,14 +74,14 @@
         "distance": 0.054792
       },
       {
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built an AI skill to write like me",
+        "distance": 0.076035
+      },
+      {
         "url": "/articles/role-bitcoin-gen-ai/",
         "title": "The Role of Bitcoin in the Era of Generative AI",
         "distance": 0.079643
-      },
-      {
-        "url": "/media/podcast-liquid-network-code-satoshi/",
-        "title": "Podcast - Liquid Network - LLMs for Bitcoin Development with Spirit of Satoshi",
-        "distance": 0.080341
       }
     ],
     "/articles/dez-anos-de-bitcoin/": [
@@ -139,17 +139,17 @@
       {
         "url": "/articles/role-bitcoin-gen-ai/",
         "title": "The Role of Bitcoin in the Era of Generative AI",
-        "distance": 0.074569
+        "distance": 0.068375
       },
       {
         "url": "/articles/bolt-fun-story/",
         "title": "Bolt Fun Story: training an AI on Miniscript in a week",
-        "distance": 0.080479
+        "distance": 0.076035
       },
       {
         "url": "/projects/fran/",
         "title": "Fran / AI++ - Voice-first Bitcoin AI assistant",
-        "distance": 0.095515
+        "distance": 0.086785
       }
     ],
     "/articles/nao-existem-atalhos-para-uma-criptomoeda-de-preco-estavel/": [
@@ -223,8 +223,8 @@
     "/articles/role-bitcoin-gen-ai/": [
       {
         "url": "/articles/how-i-built-breno-voice/",
-        "title": "How I built a Codex skill to write like me",
-        "distance": 0.074569
+        "title": "How I built an AI skill to write like me",
+        "distance": 0.068375
       },
       {
         "url": "/articles/bolt-fun-story/",
@@ -1055,14 +1055,14 @@
     ],
     "/projects/building-llm-applications-with-dspy/": [
       {
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built an AI skill to write like me",
+        "distance": 0.106187
+      },
+      {
         "url": "/articles/bolt-fun-story/",
         "title": "Bolt Fun Story: training an AI on Miniscript in a week",
         "distance": 0.107172
-      },
-      {
-        "url": "/articles/how-i-built-breno-voice/",
-        "title": "How I built a Codex skill to write like me",
-        "distance": 0.10983
       },
       {
         "url": "/projects/portfolio-optimization-thesis/",
@@ -1150,9 +1150,9 @@
         "distance": 0.086232
       },
       {
-        "url": "/projects/granola/",
-        "title": "Granola - Cashu-based exchange",
-        "distance": 0.088194
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built an AI skill to write like me",
+        "distance": 0.086785
       }
     ],
     "/projects/freedom-skills/": [
@@ -1167,9 +1167,9 @@
         "distance": 0.098946
       },
       {
-        "url": "/projects/stealth/",
-        "title": "Stealth - Bitcoin wallet privacy auditing tool",
-        "distance": 0.103163
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built an AI skill to write like me",
+        "distance": 0.10141
       }
     ],
     "/projects/granola/": [
@@ -1350,8 +1350,8 @@
       },
       {
         "url": "/articles/how-i-built-breno-voice/",
-        "title": "How I built a Codex skill to write like me",
-        "distance": 0.096175
+        "title": "How I built an AI skill to write like me",
+        "distance": 0.094802
       },
       {
         "url": "/articles/role-bitcoin-gen-ai/",
@@ -1366,14 +1366,14 @@
         "distance": 0.062497
       },
       {
+        "url": "/articles/how-i-built-breno-voice/",
+        "title": "How I built an AI skill to write like me",
+        "distance": 0.099468
+      },
+      {
         "url": "/articles/role-bitcoin-gen-ai/",
         "title": "The Role of Bitcoin in the Era of Generative AI",
         "distance": 0.100725
-      },
-      {
-        "url": "/articles/how-i-built-breno-voice/",
-        "title": "How I built a Codex skill to write like me",
-        "distance": 0.104
       }
     ],
     "/projects/satoshi-7b/": [

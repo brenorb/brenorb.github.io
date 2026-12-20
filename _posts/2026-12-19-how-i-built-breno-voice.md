@@ -3,13 +3,12 @@ layout: post
 content_type: article
 permalink: /articles/how-i-built-breno-voice/
 lang: en
-title: "How I built a Codex skill to write like me"
+title: "How I built an AI skill to write like me"
 date: 2026-12-19
-excerpt: "I used 13 articles and 101 answers from my book on Bitcoin to build a Codex skill that writes like me. How would I know if it worked?"
+excerpt: "I used 13 articles and 101 answers from my book on Bitcoin to build an AI skill that writes like me. How would I know if it worked?"
 description: "How I built breno-voice, tested four versions against my own writing with blind pairwise comparisons, and found out where the skill helped."
 tags:
 - ai
-- codex
 - writing
 - evals
 - bitcoin
@@ -22,7 +21,7 @@ It occurred to me that I could use the book to answer a 102nd question. How much
 
 There’s a small complication. I could probably write half a dozen different answers to the same question, all of which would sound remarkably like me. How would I know if I was making any progress?
 
-I used an idea from Michael Taylor’s [The Pairwise Gold Triad](https://www.saxifrage.xyz/post/pairwise-gold-triad-eval) to build and evaluate a Codex skill I called `breno-voice`.
+I used an idea from Michael Taylor’s [The Pairwise Gold Triad](https://www.saxifrage.xyz/post/pairwise-gold-triad-eval) to build and evaluate an AI skill I called `breno-voice`.
 
 ## TL;DR — How to clone your own writing voice
 
@@ -42,21 +41,21 @@ In [question 21 of the book](https://bitcoin101.site/cap%C3%ADtulo%20aberto/2025
 
 I then ask the reader to consider what happens if I make a copy of a contract between two other people and change one of the clauses. I now have a perfectly good copy of a contract that neither of them has agreed to. I still have to convince both of them to abandon the previous contract and adopt mine.
 
-Suppose I now want Codex to write an article about artificial intelligence. What exactly should it learn from this passage?
+Suppose I now want my clanker to write an article about artificial intelligence. What exactly should it learn from this passage?
 
 What I find useful about the analogy is that by the time I get to the part where I have to convince the two people to sign my contract, the reader has probably already figured out the difficulty of changing the rules of Bitcoin. I can leave a reasonably complicated discussion about distributed consensus to a subsequent question.
 
-I had Codex go through my writing looking for these sorts of decisions and turn them into instructions. Here’s an excerpt from the version I ended up installing, translated from Portuguese.
+I had the agent go through my writing looking for these sorts of decisions and turn them into instructions. Here’s an excerpt from the version I ended up installing, translated from Portuguese.
 
 > If the reason is missing, look for who has the power or the incentive to act, whose permission or trust the system requires and what the person can actually do. If a comparison is missing, put both things through the same test.
 
 The skill itself is fairly small. I kept about 570 words of instructions in `SKILL.md` and another 277 words in `references/voice.md`, with excerpts from my writing and a brief explanation of what I was doing in each one. The contract is one of them.
 
-When I ask Codex to use `$breno-voice`, it can read these two files. It doesn’t need access to my Obsidian vault, my website or any of the evaluation code. I didn’t fine-tune a model.
+When I ask an agent to use `$breno-voice`, it can read these two files. It doesn’t need access to my Obsidian vault, my website or any of the evaluation code. I didn’t fine-tune a model.
 
 ## Turning a book into a test set
 
-I asked Codex to get the Markdown files for all 13 articles in the [Writing section of my website](https://brenorb.com/articles/) and the 101 numbered answers from the first edition of the book in Obsidian.
+I asked the agent to get the Markdown files for all 13 articles in the [Writing section of my website](https://brenorb.com/articles/) and the 101 numbered answers from the first edition of the book in Obsidian.
 
 During the first run I remembered a rather inconvenient detail about the dataset. Some of the better explanations in my book were written by Satoshi Nakamoto.
 
@@ -75,7 +74,7 @@ Out of 114 documents, 65 yielded a usable example. We selected 20 to develop the
 
 Consider how much information I’ve already given the model by the time it has read two paragraphs of my writing on the exact subject I want it to write about. It can probably do a fairly good imitation of me already.
 
-So I had Codex fill in all 20 gaps without the skill. I explicitly asked it to match the author’s style, tone and reasoning. I saved those answers and gave a fresh instance of the same model the exact same task, this time with the skill.
+So I had the clanker fill in all 20 gaps without the skill. I explicitly asked it to match the author’s style, tone and reasoning. I saved those answers and gave a fresh instance of the same model the exact same task, this time with the skill.
 
 A third instance got my original paragraph and both attempts at reproducing it, labeled A and B. It had to pick the one closest to mine in style, tone and content and briefly explain why. The Python script shuffled the labels so the skill appeared 10 times as A and 10 times as B.
 
