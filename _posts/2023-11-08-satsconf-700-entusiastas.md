@@ -8,6 +8,8 @@ date:   2023-11-08
 excerpt: "O maior evento 100% Bitcoin do Brasil ocorreu ao longo do feriado; mais de 1,8 mil pagamentos em BTC foram feitos no encontro"
 description: "Cobertura da Satsconf 2023 em São Paulo, com foco no tamanho do evento, convidados técnicos e confirmação da edição seguinte."
 content_type: media
+platform: Portal do Bitcoin
+external_url: https://portaldobitcoin.uol.com.br/satsconf-reune-cerca-de-700-entusiastas-de-bitcoin-em-sp-e-confirma-3a-edicao-em-2024/
 tags:
 - bitcoin
 - hackathon

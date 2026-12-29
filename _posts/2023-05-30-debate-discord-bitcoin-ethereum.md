@@ -8,6 +8,8 @@ date:   2023-05-30
 excerpt: "Especialistas vão conversar sobre as características de cada protocolo"
 description: "Registro do debate promovido pelo Mercado Bitcoin sobre as virtudes, limites e narrativas de Bitcoin versus Ethereum."
 content_type: media
+platform: Portal do Bitcoin
+external_url: https://portaldobitcoin.uol.com.br/evento-no-discord-vai-debater-qual-e-a-melhor-criptomoeda-bitcoin-ou-ethereum/
 tags:
 - bitcoin 
 - ethereum

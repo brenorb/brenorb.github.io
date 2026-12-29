@@ -9,6 +9,8 @@ last_modified_at: 2026-08-09
 excerpt: "O desenvolvedor do Bitcoin Core Luke Dash Jr é contrário aos Ordinals e já recusa essas transações em seu servidor"
 description: "Panorama do debate sobre Ordinals no Bitcoin, com argumentos de quem vê inovação, neutralidade ou abuso do espaço em bloco."
 content_type: media
+platform: Portal do Bitcoin
+external_url: https://portaldobitcoin.uol.com.br/os-ordinals-deveriam-ser-banidos-da-blockchain-do-bitcoin-o-que-dizem-os-especialistas/
 tags:
 - bitcoin 
 - ordinals

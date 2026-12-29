@@ -34,6 +34,7 @@ layout: compress
                         <i class="fa fa-chevron-left"></i>
                     </a>
                 </div>
+                {% if page.content_type == "media" %}{% include media-header.html %}{% endif %}
                 {{ content }}
                 {% assign media_appendix = site.data.media_appendices[page.slug] %}
                 {% if page.show_transcript != false and media_appendix and media_appendix.items and media_appendix.items.size > 0 %}

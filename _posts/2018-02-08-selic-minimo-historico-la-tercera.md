@@ -9,6 +9,8 @@ excerpt: "Matéria do Pulso / La Tercera sobre a Selic no menor nível desde 199
 description: "Registro de participação em matéria do Pulso / La Tercera sobre a Selic em mínima histórica, com comentário de Breno Brito sobre previdência, ajuste fiscal e sustentabilidade de juros mais baixos no Brasil."
 feature: /assets/generated/selic-minimo-historico-latercera-2018.jpg
 content_type: media
+platform: La Tercera
+external_url: https://www.latercera.com/pulso/central-brasil-recorta-tasa-selic-675-alcanzando-minimo-historico-desde-1999/
 tags:
 - macroeconomics
 - brazil

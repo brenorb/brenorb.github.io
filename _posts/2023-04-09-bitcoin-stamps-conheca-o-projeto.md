@@ -8,6 +8,8 @@ date: 2023-04-09
 excerpt: "O que são os Bitcoin Stamps e como eles podem revolucionar a indústria NFT dentro da blockchain do BTC"
 description: "Apresentação do protocolo Bitcoin Stamps, suas diferenças em relação aos Ordinals e o debate sobre permanência de dados na blockchain."
 content_type: media
+platform: Portal do Bitcoin
+external_url: https://portaldobitcoin.uol.com.br/bitcoin-stamps-conheca-o-projeto-que-esta-invadindo-a-rede-da-maior-criptomoeda-do-mundo/
 tags:
 - bitcoin
 - nft

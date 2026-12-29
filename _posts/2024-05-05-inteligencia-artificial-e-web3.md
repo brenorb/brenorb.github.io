@@ -8,6 +8,8 @@ date:   2024-05-05
 excerpt: "A inteligência artificial está transformando a Web 3.0 com seu poder de aprendizado e decisão autônoma."
 description: "Introdução à relação entre inteligência artificial e Web3, com foco em autonomia, dados, descentralização e limites reais dessa combinação."
 content_type: media
+platform: Mercado Bitcoin
+external_url: https://www.mercadobitcoin.com.br/economia-digital/tecnologia/o-que-e-inteligencia-artificial/
 tags:
 - technology 
 - ai

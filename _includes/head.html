@@ -94,14 +94,25 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
+      {% if page.content_type == "media" %}
+      "@type": {% if page.categories contains "podcast" %}"PodcastEpisode"{% else %}"CreativeWork"{% endif %},
+      "name": {{ page.title | jsonify }},
+      {% if page.external_url or page.media_url %}
+      "isBasedOn": {{ page.external_url | default: page.media_url | jsonify }},
+      {% endif %}
+      {% if page.youtube_id or page.media_url %}
+      "encoding": { "@id": {{ page.url | absolute_url | append: "#recording" | jsonify }} },
+      {% endif %}
+      {% else %}
       "@type": "Article",
+      "articleSection": {{ page.content_type | default: "article" | jsonify }},
+      {% endif %}
       "headline": {{ page.title | jsonify }},
       "description": {{ page_description | markdownify | strip_html | strip_newlines | jsonify }},
       "image": {{ schema_image | jsonify }},
       "url": {{ page.url | replace:'index.html','' | prepend: site.url | jsonify }},
       "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
       "dateModified": {{ page_last_modified | date_to_xmlschema | jsonify }},
-      "articleSection": {{ page.content_type | default: "article" | jsonify }},
       "inLanguage": {{ page_lang | jsonify }},
       "isAccessibleForFree": true,
       "author": {
@@ -118,6 +129,7 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
+      "@id": {{ page.url | absolute_url | append: "#recording" | jsonify }},
       "@type": {% if page.media_type == "audio" %}"AudioObject"{% else %}"VideoObject"{% endif %},
       "name": {{ page.title | jsonify }},
       "description": {{ page_description | markdownify | strip_html | strip_newlines | jsonify }},
