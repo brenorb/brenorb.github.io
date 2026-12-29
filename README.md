@@ -7,6 +7,13 @@ This repo contains Breno Brito's personal site, including:
 - profile and static pages such as `/about/`, `/projects/`, and `/media/`
 - machine-readable crawler context in `llms.txt` and `llms-ctx-full.txt`
 
+## Homepage
+
+Set `featured_project` in `index.html` to a project's canonical path.
+The newest project is the fallback. The writing and media lists each
+show the latest three posts in their archive. After a production build
+with an empty base path, run `ruby scripts/check_home.rb`.
+
 ## Local development
 
 Requirements:
