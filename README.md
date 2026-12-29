@@ -63,6 +63,16 @@ Audit post metadata coverage:
 ruby scripts/audit_post_metadata.rb
 ```
 
+## Media pages
+
+Use `content_type: media` and a short excerpt. For written coverage set
+`external_url` and `platform`. For recordings keep the player in the body,
+with `youtube_id` or `media_url` in front matter. Use `media_type: audio`
+for audio, `media_content_url` for a direct recording and `media_embed_url`
+for a player URL. Set `category: podcast` for podcast episodes. The shared
+header links out without embedding a second player. The primary work points
+to its recording by ID. Run `ruby scripts/check_media_pages.rb` after building.
+
 ## Semantic related pages
 
 Related pages use [Multilingual E5 Small](https://huggingface.co/intfloat/multilingual-e5-small), with [quantized ONNX weights](https://huggingface.co/Xenova/multilingual-e5-small) and Transformers.js. The model revision and runtime version are pinned in `scripts/build_related_posts.mjs` and `package-lock.json`.

@@ -8,6 +8,8 @@ date:   2022-04-01
 excerpt: "Mais de 90% de todo o fornecimento do bitcoin já foi lançado ao mercado"
 description: "Comentário sobre o marco de 19 milhões de bitcoins minerados e o que a escassez programada significa para a emissão futura da rede."
 content_type: media
+platform: Portal do Bitcoin
+external_url: https://portaldobitcoin.uol.com.br/bitcoin-atinge-marco-de-19-milhoes-de-btcs-minerados-restam-2-milhoes/
 tags:
 - bitcoin
 - halving

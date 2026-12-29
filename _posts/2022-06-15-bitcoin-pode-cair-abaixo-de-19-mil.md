@@ -8,6 +8,8 @@ date:   2022-06-15
 excerpt: "Desde que começou a circular, o preço da principal criptomoeda nunca caiu abaixo da máxima histórica do halving anterior. No caso atual, essa barreira seria de US$ 19.783."
 description: "Análise sobre a possibilidade de o Bitcoin cair abaixo da máxima do ciclo anterior e por que isso quebraria um padrão histórico relevante."
 content_type: media
+platform: Portal do Bitcoin
+external_url: https://portaldobitcoin.uol.com.br/o-bitcoin-pode-cair-abaixo-de-us-19-mil-veja-o-que-mostra-a-historia-do-preco-da-criptomoeda/
 tags:
 - bitcoin
 - price

@@ -1,0 +1,24 @@
+{% assign source = page.external_url | default: page.media_url %}
+{% assign platform = page.platform %}
+{% if page.youtube_id %}
+    {% assign source = "https://www.youtube.com/watch?v=" | append: page.youtube_id %}
+    {% assign platform = platform | default: "YouTube" %}
+{% elsif page.spotify_id %}
+    {% assign platform = platform | default: "Spotify" %}
+{% elsif source contains "fountain.fm/" %}
+    {% assign platform = platform | default: "Fountain" %}
+{% endif %}
+{% if page.media_type == "audio" %}
+    {% assign action = "Ouvir" %}
+    {% if page.lang == "en" %}{% assign action = "Listen" %}{% endif %}
+{% elsif page.youtube_id or page.media_type == "video" or page.media_content_url %}
+    {% assign action = "Assistir" %}
+    {% if page.lang == "en" %}{% assign action = "Watch" %}{% endif %}
+{% else %}
+    {% assign action = "Ler na fonte" %}
+    {% if page.lang == "en" %}{% assign action = "Read original" %}{% endif %}
+{% endif %}
+<div class="media-header">
+    {% if page.excerpt %}<p>{{ page.excerpt | strip_html | escape_once }}</p>{% endif %}
+    {% if source %}<p><a class="btn btn-info" href="{{ source | escape }}">{{ action }}{% if platform %} · {{ platform | escape }}{% endif %}</a></p>{% endif %}
+</div>

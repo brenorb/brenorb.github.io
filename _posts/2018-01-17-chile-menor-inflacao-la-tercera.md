@@ -9,6 +9,8 @@ excerpt: "Matéria do Pulso / La Tercera sobre a inflação na América Latina e
 description: "Registro de participação em matéria do Pulso / La Tercera sobre a inflação na América Latina em 2017, com comentário de Breno Brito sobre a desaceleração da inflação no Brasil."
 feature: /assets/generated/latam-inflation-latercera-2018.jpg
 content_type: media
+platform: La Tercera
+external_url: https://www.latercera.com/pulso/chile-cierra-2017-segundo-pais-la-region-la-menor-inflacion/
 tags:
 - macroeconomics
 - inflation

@@ -9,6 +9,8 @@ date: 2023-05-08
 excerpt: "Uma bifurcação de cadeia de dois blocos de profundidade não é comum e só aconteceu duas vezes."
 description: "Resumo da breve divisão de cadeia no Bitcoin, das suspeitas de gasto duplo e do que realmente torna esse evento raro."
 content_type: media
+platform: Portal do Bitcoin
+external_url: https://portaldobitcoin.uol.com.br/blockchain-do-bitcoin-sofre-breve-divisao-e-suspeita-de-gasto-duplo-entenda/
 tags:
 - bitcoin
 - blockchain
