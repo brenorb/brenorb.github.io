@@ -1,0 +1,12 @@
+{% assign narration = site.data.narrations[page.url] %}
+{% if narration.audio_url %}
+<section aria-label="{% if page.lang == 'en' %}Narration{% else %}Narração{% endif %}">
+    <p>{% if page.lang == 'en' %}Listen to this post{% else %}Ouça este texto{% endif %} · {{ narration.credit | escape }}</p>
+    <audio controls preload="none" style="width:100%" src="{{ narration.audio_url | escape }}"></audio>
+    <p>
+        <a href="{{ narration.audio_url | escape }}">MP3</a>
+        {% if narration.spotify %} · <a href="{{ narration.spotify | escape }}">Spotify</a>{% endif %}
+        {% if narration.youtube %} · <a href="{{ narration.youtube | escape }}">YouTube</a>{% endif %}
+    </p>
+</section>
+{% endif %}
