@@ -25,6 +25,8 @@ jobs:
         with:
           node-version: 20
 
+      - name: Verify Amazon book links
+        run: ruby scripts/check_book_links.rb
       - name: Verify feature image sizes
         run: ruby scripts/check_feature_images.rb
 

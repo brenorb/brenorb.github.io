@@ -63,6 +63,18 @@ Audit post metadata coverage:
 ruby scripts/audit_post_metadata.rb
 ```
 
+## Amazon book links
+
+Keep each Amazon destination on the book`s project page. Link there from articles.
+For new titles, check the BR edition in [btc-graph](https://github.com/brenorb/btc-graph)
+under `content/nodes` first. Fix missing or invalid links upstream before copying
+the BR short link to the post and the inventory in `scripts/check_book_links.rb`.
+Three existing titles outside that catalog retain their verified affiliate links.
+
+Run `ruby scripts/check_book_links.rb` to check the site offline. Pass the path
+to a current btc-graph checkout as the first argument to also check the inventory
+against every matching book resource.
+
 ## Semantic related pages
 
 Related pages use [Multilingual E5 Small](https://huggingface.co/intfloat/multilingual-e5-small), with [quantized ONNX weights](https://huggingface.co/Xenova/multilingual-e5-small) and Transformers.js. The model revision and runtime version are pinned in `scripts/build_related_posts.mjs` and `package-lock.json`.
