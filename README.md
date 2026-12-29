@@ -7,6 +7,21 @@ This repo contains Breno Brito's personal site, including:
 - profile and static pages such as `/about/`, `/projects/`, and `/media/`
 - machine-readable crawler context in `llms.txt` and `llms-ctx-full.txt`
 
+## Theme and smoke checks
+
+The home, page, post and post-list layouts share the head, menu and scripts
+in _includes. The menu uses native details and links from _data/navigation.yml.
+Images open as ordinary links. CSS sizes video iframes. The local player
+script handles chapter jumps, Spotify controls, transcripts and Escape.
+Analytics, comments, Spotify and Mermaid still load under their own conditions.
+The Pages workflow builds Jekyll after the content checks and preserves CNAME.
+
+Run `node --test scripts/theme.test.js scripts/media_chapters.test.js`.
+At phone and desktop widths, open the menu with the keyboard, follow each
+archive link, check Escape and outside clicks, then disable JS and try again.
+Open a talk and a Spotify episode. Check player width, chapter seeking and
+transcript links. Confirm archive entries remain visible without scrolling.
+
 ## Local development
 
 Requirements:
