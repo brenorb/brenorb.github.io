@@ -561,3 +561,32 @@ header .entry-meta {
 .media-transcript__speaker {
 	margin-right: 0.45rem;
 }
+
+.header.home-intro {
+    height: auto;
+    min-height: 0;
+    padding: 2rem 0 1rem;
+    .container { padding-bottom: 1rem; }
+    img { width: 96px; height: 96px; }
+}
+.home-summary {
+    margin: 0 auto 2rem;
+    overflow-wrap: anywhere;
+    h2 { margin: 0 0 1rem; font-size: 1.25rem; }
+    .btn { white-space: normal; }
+    .home-feature {
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 1.5rem;
+    }
+    .home-latest {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        @media (max-width: 800px) { grid-template-columns: 1fr; }
+        padding-top: 1.5rem;
+        ul { padding: 0; list-style: none; }
+        li { margin-bottom: 1rem; }
+        time { display: block; color: #555; font-size: .85rem; }
+    }
+}
