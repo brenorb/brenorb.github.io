@@ -1,31 +1,13 @@
-// dl-menu options
-$(function() {
-  $( '#dl-menu' ).dlmenu({
-    animationClasses : { classin : 'dl-animate-in', classout : 'dl-animate-out' }
+const menu = document.querySelector(".site-menu details");
+if (menu) {
+  document.addEventListener("click", (event) => {
+    if (!menu.contains(event.target)) menu.open = false;
   });
-});
-// Need this to show animation when go back in browser
-window.onunload = function() {};
-
-// Add lightbox class to all image links
-$("a[href$='.jpg'],a[href$='.jpeg'],a[href$='.JPG'],a[href$='.png'],a[href$='.gif']").addClass("image-popup");
-
-function normalizeResponsiveVideoEmbeds() {
-  $(".content iframe").each(function() {
-    var src = this.getAttribute("src") || "";
-    var widthAttr = (this.getAttribute("width") || "").trim();
-    if (widthAttr.indexOf("%") === -1) {
-      return;
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu.open) {
+      menu.open = false;
+      menu.querySelector("summary").focus();
     }
-
-    if (!/youtube\.com\/embed|youtube-nocookie\.com\/embed|player\.vimeo\.com\/video/i.test(src)) {
-      return;
-    }
-
-    this.setAttribute("width", "560");
-    this.setAttribute("height", "315");
-    this.style.width = "100%";
-    this.style.maxWidth = "100%";
   });
 }
 
@@ -151,7 +133,7 @@ function ensureMediaPlayerAnchor() {
     return;
   }
 
-  var mediaAnchor = firstMedia.closest("[data-spotify-episode]") || firstMedia.closest(".fluid-width-video-wrapper") || firstMedia;
+  var mediaAnchor = firstMedia.closest("[data-spotify-episode]") || firstMedia;
   if (!mediaAnchor.id) {
     mediaAnchor.id = "media-player";
   }
@@ -211,46 +193,9 @@ function wireMediaChapterSeeking() {
   }, true);
 }
 
-// FitVids options
-$(function() {
-  normalizeResponsiveVideoEmbeds();
-  $(".content").fitVids();
-});
-
 ensureMediaPlayerAnchor();
 wireMediaChapterSeeking();
 wireSpotifyPlayers();
-
-// All others
-$(document).ready(function() {
-    // zoom in/zoom out animations
-    if ($(".container").hasClass('fadeOut')) {
-        $(".container").removeClass("fadeOut").addClass("fadeIn");
-    }
-    if ($(".wrapper").hasClass('fadeOut')) {
-        $(".wrapper").removeClass("fadeOut").addClass("fadeIn");
-    }
-    $(".zoombtn").click(function() {
-        $(".container").removeClass("fadeIn").addClass("fadeOut");
-        $(".wrapper").removeClass("fadeIn").addClass("fadeOut");
-    });
-	$('.image-popup').magnificPopup({
-    type: 'image',
-    tLoading: 'Loading image #%curr%...',
-    gallery: {
-      enabled: true,
-      navigateByImgClick: true,
-      preload: [0,1] // Will preload 0 - before current, and 1 after the current image
-    },
-    image: {
-      tError: '<a href="%url%">Image #%curr%</a> could not be loaded.',
-    },
-    removalDelay: 300, // Delay in milliseconds before popup is removed
-    // Class that is added to body when popup is open. 
-    // make it unique to apply your CSS animations just to this exact popup
-    mainClass: 'mfp-fade'
-  });
-});
 
 window.addEventListener("load", function() {
   ensureMediaPlayerAnchor();
@@ -266,7 +211,7 @@ window.addEventListener("load", function() {
     return;
   }
 
-  var mediaAnchor = firstMedia.closest("[data-spotify-episode]") || firstMedia.closest(".fluid-width-video-wrapper") || firstMedia;
+  var mediaAnchor = firstMedia.closest("[data-spotify-episode]") || firstMedia;
   var note = document.createElement("p");
   note.className = "transcript-jump";
   note.innerHTML = '<a href="#transcricao">Transcription (experimental) below.</a>';

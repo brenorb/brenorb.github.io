@@ -15,8 +15,6 @@ function playerContext(tagName, readyState = 1, spotify = false) {
   const player = {
     tagName, readyState, id: "", currentTime: 0, plays: 0, loads: 0, scrolls: 0,
     closest: (selector) => {
-      // FitVids can insert a nearer wrapper; the Spotify container owns the controller and anchor.
-      if (spotify && selector.includes(".fluid-width-video-wrapper")) return { id: "" };
       return spotify && selector.includes("data-spotify-episode") ? container : null;
     },
     compareDocumentPosition: () => 4,
@@ -38,8 +36,7 @@ function playerContext(tagName, readyState = 1, spotify = false) {
   };
   const context = vm.createContext({
     document, Node: { DOCUMENT_POSITION_FOLLOWING: 4 }, URL,
-    window: { location: { href: "https://example.com/media/episode/" }, addEventListener() {} },
-    $: () => ({ addClass() {}, ready() {} })
+    window: { location: { href: "https://example.com/media/episode/" }, addEventListener() {} }
   });
   vm.runInContext(fs.readFileSync(path.join(__dirname, "../assets/js/scripts.js"), "utf8"), context);
   return { player, handlers, attributes, container, window: context.window };
