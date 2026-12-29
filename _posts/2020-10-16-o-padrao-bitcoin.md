@@ -24,4 +24,4 @@ feature: /assets/o-padrao-bitcoin.jpg
 É um dos títulos centrais da literatura de Bitcoin publicados em português e uma das traduções mais importantes em que já trabalhei nesse tema.
 
 ## Links
-[Ver na Amazon](https://amzn.to/3PgoQ1t){: .btn .btn-info}
+[Ver na Amazon](https://amzn.to/4byFMZo){: .btn .btn-info}
