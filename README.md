@@ -7,6 +7,8 @@ This repo contains Breno Brito's personal site, including:
 - profile and static pages such as `/about/`, `/projects/`, and `/media/`
 - machine-readable crawler context in `llms.txt` and `llms-ctx-full.txt`
 
+See the [local narration pilot](scripts/narrations.md) for audio scripts and RSS previews.
+
 ## Local development
 
 Requirements:

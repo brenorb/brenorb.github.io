@@ -35,6 +35,7 @@ layout: compress
                     </a>
                 </div>
                 {{ content }}
+                {% include narration.html %}
                 {% assign media_appendix = site.data.media_appendices[page.slug] %}
                 {% if page.show_transcript != false and media_appendix and media_appendix.items and media_appendix.items.size > 0 %}
                 <section id="transcricao" class="media-transcripts" data-transcript-anchor>
